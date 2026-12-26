@@ -3,11 +3,11 @@ window.homepage = {
   chineseName: "郭思源",
   biography: [
     [
-      "I am a final-year Ph.D. student at Jilin University, advised by ",
+      "I received my Ph.D. from Jilin University under the supervision of ",
       { text: "Prof. Yi Chang", href: "http://yichang-cs.com/", strong: true },
-      ". I am also fortunate to receive guidance from ",
+      " and was also fortunate to receive guidance from ",
       { text: "Prof. Jun Wang", href: "http://www0.cs.ucl.ac.uk/staff/jun.wang/", strong: true },
-      " starting from 2023."
+      "."
     ],
     [
       "My research focuses on enabling agents to ",
